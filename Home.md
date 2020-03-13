@@ -20,3 +20,4 @@ Welcome to the orbit-tracker wiki!
 - ! [convert TLE equations](http://www.stltracker.com/resources/equations)
 - [2d text labels for 3d](https://codepen.io/dxinteractive/pen/reNpOR)
 - [sat tracker js](https://www.satellite-calculations.com/TLETracker/SatTracker.htm)
+- [a library reference](https://github.com/davidcalhoun/tle.js/#getgroundtracksoptions)
