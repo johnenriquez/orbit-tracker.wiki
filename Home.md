@@ -22,3 +22,5 @@ Welcome to the orbit-tracker wiki!
 - [2d text labels for 3d](https://codepen.io/dxinteractive/pen/reNpOR)
 - [sat tracker js](https://www.satellite-calculations.com/TLETracker/SatTracker.htm)
 - [a library reference](https://github.com/davidcalhoun/tle.js/#getgroundtracksoptions)
+- [more how to calculate](https://space.stackexchange.com/questions/2512/leo-metric-to-determine-the-ground-track-of-a-satellite)
+- [lat/lng coord reference](https://en.wikipedia.org/wiki/Template:Geographical_coordinates)
