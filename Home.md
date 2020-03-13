@@ -9,6 +9,7 @@ Welcome to the orbit-tracker wiki!
     - see if there's more to datavis from API
     - consider playback of launches at locations?
 
+- [data from the source](http://celestrak.com/NORAD/elements/)
 - [three webgl tutorial start here](https://codepen.io/rachsmith/post/beginning-with-3d-webgl-pt-1-the-scene)
 - if need be see [three.js fundamentals](https://threejsfundamentals.org/threejs/lessons/threejs-fundamentals.html)
 - [build earth with webgl](https://www.sitepoint.com/building-earth-with-webgl-javascript/)
