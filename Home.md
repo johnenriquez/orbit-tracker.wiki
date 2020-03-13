@@ -18,3 +18,4 @@ Welcome to the orbit-tracker wiki!
 - [3d Starlink train](https://www.satflare.com/track.asp?q=starlink#TOP)
 - [pre-made dev API that gives lat/lng/alt](https://wheretheiss.at/w/developer)
 - ! [convert TLE equations](http://www.stltracker.com/resources/equations)
+- [2d text labels for 3d](https://codepen.io/dxinteractive/pen/reNpOR)
