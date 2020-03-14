@@ -9,6 +9,7 @@ Welcome to the orbit-tracker wiki!
     - see if there's more to datavis from API
     - consider playback of launches at locations?
 
+- !! use n2yo because no time to calculate
 - [data from the source](http://celestrak.com/NORAD/elements/)
 - [three webgl tutorial start here](https://codepen.io/rachsmith/post/beginning-with-3d-webgl-pt-1-the-scene)
 - if need be see [three.js fundamentals](https://threejsfundamentals.org/threejs/lessons/threejs-fundamentals.html)
@@ -24,3 +25,4 @@ Welcome to the orbit-tracker wiki!
 - [a library reference](https://github.com/davidcalhoun/tle.js/#getgroundtracksoptions)
 - [more how to calculate](https://space.stackexchange.com/questions/2512/leo-metric-to-determine-the-ground-track-of-a-satellite)
 - [lat/lng coord reference](https://en.wikipedia.org/wiki/Template:Geographical_coordinates)
+- [earth/planet textures](https://www.solarsystemscope.com/textures/)
